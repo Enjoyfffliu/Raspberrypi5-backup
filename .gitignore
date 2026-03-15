@@ -1,0 +1,6 @@
+yolo_venv/
+Abest_ncnn_model320/
+__pycache__/
+*.pt
+*.bin
+*.param
