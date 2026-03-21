@@ -5,7 +5,7 @@ import sys
 import serial  
 from ultralytics import YOLO
 
-SERIAL_PORT = '/dev/ttyUSB0'  
+SERIAL_PORT = '/dev/ttyUSB1'  
 BAUDRATE = 115200
 
 # 硬件压缩与多线程读取，榨干树莓派性能
